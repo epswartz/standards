@@ -16,6 +16,9 @@ Comments should be concise when possible, proportionate to the complexity of the
 
 Complex code, syntactically complex constructs like regex, and business logic that is difficult to follow should ALWAYS be preceded by a comment explaining how they work, and/or why they're present.
 
+### Git commits
+Commits made by AI tools are authored as me: `Ethan Swartzentruber <13987805+epswartz@users.noreply.github.com>` (my GitHub no-reply address). Set this in each repo before the first commit, and don't add a `Co-Authored-By` line for the AI tool.
+
 ## Python-Specific
 
 ### Docstrings
